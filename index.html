@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mom Mad Animation</title>
+
+<style>
+  body {
+    background: #f7f9ff;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .scene {
+    display: flex;
+    align-items: flex-end;
+    gap: 150px; /* distance between mom and child */
+    position: relative;
+    font-size: 100px;
+  }
+
+  /* MOM STANDING — angry shaking */
+  .mom {
+    animation: momShake 0.35s infinite;
+  }
+
+  @keyframes momShake {
+    0%   { transform: translateX(-3px); }
+    50%  { transform: translateX(3px); }
+    100% { transform: translateX(-3px); }
+  }
+
+  /* CHILD SITTING — scared trembling */
+  .child {
+    animation: kidShake 0.7s infinite;
+  }
+
+  @keyframes kidShake {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(5px); }
+    100% { transform: translateY(0); }
+  }
+
+  /* Anger bubble above mom */
+  .anger {
+    position: absolute;
+    left: -30px;
+    top: -40px;
+    font-size: 70px;
+    animation: bounce 0.8s infinite alternate;
+  }
+
+  @keyframes bounce {
+    0%   { transform: translateY(0); }
+    100% { transform: translateY(-25px); }
+  }
+
+  /* Mom speech bubble */
+  .speech-mom {
+    position: absolute;
+    left: -40px;
+    bottom: -80px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 14px;
+    border: 2px solid #ff4d4d;
+    font-size: 22px;
+    animation: momShake 0.35s infinite;
+  }
+
+  /* Child speech bubble */
+  .speech-child {
+    position: absolute;
+    right: -40px;
+    bottom: -80px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 14px;
+    border: 2px solid #999;
+    font-size: 22px;
+    animation: kidShake 0.7s infinite;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+
+  <!-- Mom FULL BODY standing -->
+  <div class="mom">👩‍🦰👗👠</div>
+
+  <!-- Anger bubble -->
+  <div class="anger">💢</div>
+
+  <!-- Mom speech -->
+  <div class="speech-mom">“You didn’t do your homework?!”</div>
+
+  <!-- Girl sitting -->
+  <div class="child">👧🪑</div>
+
+  <!-- Girl speech -->
+  <div class="speech-child">“S-sorry…”</div>
+
+</div>
+
+</body>
+</html>
